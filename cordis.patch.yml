@@ -1,0 +1,16 @@
+# dsh-amber-memory bundle patch: inserts this plugin as one row in the profile list.
+#
+# The name must be the bare package name and must match in all four places,
+# otherwise the plugin is silently skipped:
+#   1. package.json "name"          -> dsh-amber-memory
+#   2. lib/index.js exported name   -> dsh-amber-memory
+#   3. the plugin directory name    -> dsh-amber-memory
+#   4. the name in this file        -> dsh-amber-memory
+#
+# Set memoryRoot to the directory that holds your Markdown memory files.
+- insert:
+    - id: dsh-amber-memory
+      name: dsh-amber-memory
+      config:
+        enabled: true
+        # memoryRoot: ~/.dsh/memory
